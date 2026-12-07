@@ -1,0 +1,20 @@
+{
+  "name": "aiohttp_basicauth",
+  "package": "aiohttp-basicauth",
+  "version": "1.0.0",
+  "title": "مكتبة aiohttp_basicauth — مكتبة aiohttp_basicauth للغة APL للغة APL",
+  "description": "مكتبة aiohttp_basicauth للغة APL. كلمات عربية للغة APL تلف حزمة aiohttp_basicauth.",
+  "entry": "aiohttp_basicauth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiohttp-basicauth"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiohttp_basicauth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiohttp_basicauth"
+}
